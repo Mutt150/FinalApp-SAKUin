@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <!-- DK Cool Crayon Font -->
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        android:font="@font/dk_cool_crayon"
+        app:fontStyle="normal"
+        app:fontWeight="400"
+        app:font="@font/dk_cool_crayon" />
+        
+    <!-- SF Pro Rounded Font -->
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        android:font="@font/sf_pro_rounded"
+        app:fontStyle="normal"
+        app:fontWeight="400"
+        app:font="@font/sf_pro_rounded" />
+</font-family>
